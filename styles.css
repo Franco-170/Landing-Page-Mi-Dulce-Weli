@@ -1,0 +1,99 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 60px;
+  flex-direction: column;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to bottom, #fff1f2, #e4b3b3);
+  margin: 0;
+  min-height: 100vh;
+  color: #2e2e2e;
+}
+
+.Encabezado {
+  font-size: 4.5rem;
+  color: #fff;
+}
+
+.contenedor-descarga {
+  background-image: url(imagen.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 90%;
+  max-width: 88rem;
+  height: 40vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 1rem;
+  position: relative;
+  z-index: 1;
+  gap: 1rem;
+  overflow: hidden;
+  border-radius: 1.5rem;
+  box-shadow: 0px 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+.contenedor-descarga::before {
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.4);
+  content: "";
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+}
+
+.contenedor-descarga > h1 {
+  font-size: clamp(2rem, 6vw, 3.75rem);
+}
+
+.contenedor-descarga * {
+  position: relative;
+  z-index: 2;
+}
+
+.descarga {
+  display: inline-flex;
+  align-items: center;
+  font-weight: 500;
+  padding: 1.5rem;
+  background-color: #faa6a2;
+  border-radius: 1rem;
+  font-size: 1.5rem;
+  text-decoration: none;
+  color: #fff;
+}
+
+.contenedor-redes-sociales {
+  margin-top: 3.5rem;
+  display: flex;
+  gap: 2rem;
+}
+
+.redes {
+  background-color: #f4a7a3;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 3px 7px 10px rgba(0, 0, 0, 0.3);
+}
+
+.iconos {
+  display: flex;
+  align-items: center;
+  color: #fff;
+  font-size: 2rem;
+  cursor: auto;
+}
